@@ -64,7 +64,7 @@ ln -s ../../.agents/skills/onboard-chart .cursor/skills/onboard-chart
 ln -s ../../.agents/skills/onboard-chart .claude/skills/onboard-chart
 ```
 
-Invoke the workflow: `@onboard-chart/SKILL.md`. Come back next week, invoke the same file, and it picks up where you left off.
+Invoke the workflow: `@onboard-chart/SKILL.md`. This is a prompt mention that attaches the router to the conversation -- distinct from how a router references its phase files, which is by backticked relative path. Come back next week, invoke the same file, and it picks up where you left off.
 
 ---
 

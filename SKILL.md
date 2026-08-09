@@ -137,6 +137,7 @@ The router:
 - Collects ONE key identifier (service name, account alias, hostname, etc.)
 - Detects progress by inspecting the repo (which files exist = which phases done)
 - Routes to the correct phase
+- Names the phase file by relative path and instructs the agent to read it. The read is the load; a bare path is not a directive to load anything.
 - **Never generates files itself**
 
 The router MUST include:
@@ -145,7 +146,7 @@ The router MUST include:
 3. **Progress Detection table** -- maps file existence to phase completion
 4. **Determine Phase table** -- maps detected state to recommended action
 5. **Route to Phase** -- presents options to the user
-6. **Phase Files table** -- lists all phases with `@` references
+6. **Phase Files table** -- lists all phases as backticked relative paths, one level deep from the router
 
 ### Phase Module Rules
 
