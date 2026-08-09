@@ -69,7 +69,7 @@ Every PR must:
 
 ### Running Validation
 
-There is no build step. Review your markdown renders correctly and all internal `@`-references resolve to existing files.
+There is no build step. Review your markdown renders correctly and all internal links resolve to existing files.
 
 ### License
 
